@@ -1,0 +1,18 @@
+# 生成数据（自备，不提交）
+distill/audio/
+distill/bilingual/
+distill/ja_ref/
+distill/*.log
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+
+# 模型 / 音频
+*.pth
+*.pt
+*.index
+*.wav
+*.mp3
+*.flac
